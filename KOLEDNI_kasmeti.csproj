@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{AC4FD85B-C8AB-4FD0-B05E-032BBCFC5C74}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>KOLEDNI_kasmeti</RootNamespace>
+    <AssemblyName>KOLEDNI_kasmeti</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="kasmet1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="kasmet1.Designer.cs">
+      <DependentUpon>kasmet1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="kasmet2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="kasmet2.Designer.cs">
+      <DependentUpon>kasmet2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="kasmet3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="kasmet3.Designer.cs">
+      <DependentUpon>kasmet3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="kasmet4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="kasmet4.Designer.cs">
+      <DependentUpon>kasmet4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="kasmet1.resx">
+      <DependentUpon>kasmet1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="kasmet2.resx">
+      <DependentUpon>kasmet2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="kasmet3.resx">
+      <DependentUpon>kasmet3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="kasmet4.resx">
+      <DependentUpon>kasmet4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Depositphotos_60175073_m-2015.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\360_F_298075849_XSXBshTM589esdqUUHPqpdX95d2QqyKE.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\37b9b7a1-6e17-4758-879e-acf898b86098.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\christmas-greetings-1629475661.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a-cozy-fireplace-with-a-christmas-tree-and-four-red-stockings-hanging-from-it-photo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a-cozy-fireplace-with-a-christmas-tree-and-four-red-stockings-hanging-from-it-photo1.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
